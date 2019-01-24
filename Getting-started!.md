@@ -36,3 +36,5 @@ Here is a list of the tool you will need for both platforms:
     * -> Under CMake panel, look for Install > Project
     * -> Same as for Linux build process :  new directory Install sould be present in your local repo.
 
+[Go back to Home!](https://github.com/bebenlebricolo/FreeMyCode/wiki)
+
