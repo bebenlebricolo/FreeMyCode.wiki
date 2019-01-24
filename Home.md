@@ -5,7 +5,8 @@ As you may imagine, this tool was developed exclusively on my spare time, mainly
 I hope this wiki will provide you with some useful information about how FreeMyCode works, and the way it has been designed.
 
 ### Disclaimer
-Simply bear it mind that FreeMyCode was originally started when I only had very little C++ experience, and it grew more complex as I progressed onto my own learning path. If I were to rewrite it some day, I may use other implementations and its architecture will probably be a bit different, however its concepts will remain intact.
+Simply bear it mind that FreeMyCode was originally started when I only had very little C++ experience, and it grew more and more complex as I progressed onto my own learning path. 
+If I were to rewrite it some day, I may use other implementations and its architecture will probably be a bit different, however its concepts will remain intact and it behaves as I expect it to as it is (that's a pretty good point!).
 
 # FreeMyCode wiki's outline
 ## Getting started !
