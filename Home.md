@@ -8,22 +8,25 @@ I hope this wiki will provide you with some useful information about how FreeMyC
 Simply bear it mind that FreeMyCode was originally started when I only had very little C++ experience, and it grew more complex as I progressed onto my own learning path. If I were to rewrite it some day, I may use other implementations and its architecture will probably be a bit different, however its concepts will remain intact.
 
 # FreeMyCode wiki's outline
-* ##  Getting started !
-* ###   Grab FreeMyCode
-* ####   Compile it from its sources
-* ####   Install FreeMyCode
-* ###   How to use FreeMyCode?
-* ####   Using Python command line frontend
-* ####   Using internal command line tool
-* ####   Use your own license file
-* ####   Add your own user information
-* ####   Run it!
+## Getting started !
+  * Grab FreeMyCode
+  * Or compile it from sources
+  * Install FreeMyCode
+
+## How to use FreeMyCode?
+  * Configure it!
+    * Add your own license file
+    * Add your own user information
+  * Speak with it!
+    * Using Python command line frontend
+    * Using internal command line tool
+  * Run it!
 
 ## Design discussions
-###  Goals of FreeMyCode
-###  Concepts behind FreeMyCode
-###  Project's architecture
-###  How modules work all together? (more detailed)
-###  Take the control over FreeMyCode (key entry points)
-###  What's next?
+   * Goals of FreeMyCode
+   * Concepts behind FreeMyCode
+   * Project's architecture
+   * How modules work all together? (more detailed)
+   * Take the control over FreeMyCode (key entry points)
+   * What's next?
 
