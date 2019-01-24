@@ -10,7 +10,7 @@ Simply bear it mind that FreeMyCode was originally started when I only had very 
 If I were to rewrite it some day, I may use other implementations and its architecture will probably be a bit different, however its concepts will remain intact and it behaves as I expect it to as it is (that's a pretty good point!).
 
 # FreeMyCode wiki's outline
-## Getting started !
+## [Getting started!](https://github.com/bebenlebricolo/FreeMyCode/wiki/Getting-started!)
   * Grab FreeMyCode
   * Or compile it from sources
   * Install FreeMyCode
