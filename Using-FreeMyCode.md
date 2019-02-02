@@ -175,3 +175,6 @@ Usage example : $  python LaunchFreeMyCode.py <InstallationFolder> <TargetedDire
              -> Note 2 : License.txt should have EXACTLY that name for the program to start.
 ```
  
+As you may notice, this frontend ask for a very few input folders. Starting from them, it will then inspect each arguments and look for specific files. If everything is setup correctly, FreeMyCode will start processing your targeted directory.
+
+### Understanding FreeMyCode output
