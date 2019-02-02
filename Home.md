@@ -76,7 +76,8 @@ along with this program.  If not, see <https://www.gnu.org/licenses/>.
 */
 
 
-// Note: this is actually the real command_line_parser.h header used in FreeMyCode sources ;)
+// Note: this is actually the real command_line_parser.h 
+// header used in FreeMyCode sources ;)
 
 #ifndef COMMAND_LINE_PARSER_HEADER
 #define COMMAND_LINE_PARSER_HEADER
