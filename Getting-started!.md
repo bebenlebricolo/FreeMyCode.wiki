@@ -5,7 +5,7 @@ Speaking of getting FreeMyCode, there is 2 ways you can grab the tool : it is av
 *Note: I only provided a Windows x86 binary distribution as someone wanted to test the tool before having a real stable release for both platforms ; this shall be updated soon with both GNU/Linux and Windows binaries.*
 
 # Grab it from online releases
-As mentioned above, the archive which could be found under the Releases tab only works on Windows x86 platforms at the moment. It is a packaged version of the future Installation folder of FreeMyCode, embedding the binary tool alongside necessary resources, such as Pre-processed licenses files and template configuration files.
+As mentioned above, the archive which could be found under the [Releases](https://github.com/bebenlebricolo/FreeMyCode/releases) tab only works on Windows x86 platforms at the moment. It is a packaged version of the future Installation folder of FreeMyCode, embedding the binary tool alongside necessary resources, such as Pre-processed licenses files and template configuration files.
 
 # Compile it from sources
 This is where the fun part starts.
