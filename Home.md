@@ -15,7 +15,7 @@ If I were to rewrite it some day, I may use other implementations and its archit
   * Or compile it from sources
   * Install FreeMyCode
 
-## How to use FreeMyCode?
+## [How to use FreeMyCode?](https://github.com/bebenlebricolo/FreeMyCode/wiki/Using-FreeMyCode)
   * Configure it!
     * Add your own license file
     * Add your own user information
