@@ -53,9 +53,34 @@ Back to Secondary_input.json, you may find a template which could be used to wri
 ```
 
 This file will be processed by FreeMyCode, and will then be used to write the same data atop each targeted file.
-Here is the result of the above example, written down on a C++ header:
+The output of this process has a YAML-like structure, which aims to be more "human-readable" than any other data structure. It has been used mainly for ease of reading.
+Here is the result of the above example, written down into a C++ header:
 
-
+```cpp
+/*
+------------------
+@<FreeMyCode>
+FreeMyCode version : 1.0 RC alpha
+    Author : bebenlebricolo
+    Contributors : 
+        Dummy author 1
+        Dummy author 2
+        Dummy author 3
+    License : 
+        name : GPLv3
+        url : https://www.gnu.org/licenses/quick-guide-gplv3.html
+    Organisation : 
+        type : Independant
+        name : bebenCorp
+        url : https://github.com/bebenlebricolo
+    Date : 30/04/2018
+    Custom Tag 1 : Hello World
+    Custom Tag 2 : My Super Duper Cool coffee
+    Custom Tag 3 : I want more tags!!!
+<FreeMyCode>@
+------------------
+*/
+```
 
 
 ### Config.json
