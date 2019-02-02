@@ -130,4 +130,48 @@ Here is a more complete example of FreeMyCode Config.json writing style :
         "Single line comment": "'"         // Some languages only implements a restricted set of commenting rules
       }
 ```
+
+## Enough configuration! Time to speak with it!
+Now that the configuration step is behind us, we  may start to actually talk to FreeMyCode!
+The first thing we need to do is gather the required files and check their paths.
+As FreeMyCode provides a simplified Python frontend (command line interface), we will focus on what it needs : simply ask it what it wants!
+
+On Linux, open a terminal (ctrl+alt+T) and navigate to where you want FreeMyCode to run:
+```bash
+cd my_very_own_directory
+```
+*Note for Windows users: find the appropriate toolset that works for you, such as [git-for-windows](https://gitforwindows.org/) and you may use the same input as Linux users. Simply open a terminal and redo the same steps*
+
+Then, identify the FreeMyCode installation folder. As FreeMyCode is totally 'portable', you can simply put it wherever you want, even aside to the folder you are about to process.
+Once this is done, you can issue the following command :
+```bash
+python3 <FreeMyCode Install Folder>/Scripts/Multi-Platform/LaunchFreeMyCode.py
+```
+Normally, this command shall reply this to you:
+
+```
+Current working dir is = <my_very_own_directory>
+[ ERROR ] : Args count is too small, please check your input
+---------- USAGE ---------
+This tool is used as an abstraction layer for FreeMyCode user
+
+Usage example : $  python LaunchFreeMyCode.py <InstallationFolder> <TargetedDirectory> <RessourcesDirectory>
+
+ Where : 
+   InstallationFolder stands for the FreeMyCode installation folder 
+   TargetedDirectory is the project's directory to be analysed
+   RessourcesDirectory is the directory where the user may store ressources files
+
+ Note : 
+   Installation folder may contain : 
+   * bin/ folder 
+   * Config.json file 
+   * Ressources/ folder 
+        * Ressources/Spectrums folder 
+        * Ressources/AvailableLicenses folder 
+   RessourcesDirectory folder may contain : 
+        * SecondaryInput.json file
+        * License.txt file -> License to be used throughout the project
+             -> Note 2 : License.txt should have EXACTLY that name for the program to start.
+```
  
