@@ -19,6 +19,12 @@ This step of configuration could be divided in 3 categories:
 As you may have already noticed, new users may not start sending direct input to FreeMyCode. 
 Instead, one may focus on writing / modifying the following configuration files:
 
+### What license should I use?
+You may use whatever license you want. Simply bear in mind that FreeMyCode only knows about a license if it is already present in FreeMyCode Install/Resources... before the app starts. 
+There is no special formatting, you can write what you want or pick one license over-the-shelf, and customize it to meet your needs. The only thing you need to do, for FreeMyCode to understand and use your license, is to create a file called "License.txt" and write your License "as is" inside. 
+
+*Note : FreeMyCode Installation folder embeds some useful scripts and binaries which could be used to individually process a new License and obtain the corresponding "Spectrum". This is how we can extend FreeMyCode licenses database, simply move the new Spectrum file to the Install folder, inside Resources/Spectrums* 
+
 ### Secondary_input.json
 Secondary_input.json file, despite its awful name, is used to tell FreeMyCode how to write custom tags.
 It only requires a top node "Tags", and you are ready to go!
@@ -178,3 +184,12 @@ Usage example : $  python LaunchFreeMyCode.py <InstallationFolder> <TargetedDire
 As you may notice, this frontend ask for a very few input folders. Starting from them, it will then inspect each arguments and look for specific files. If everything is setup correctly, FreeMyCode will start processing your targeted directory.
 
 ### Understanding FreeMyCode output
+If you've made it this far, you probably noticed FreeMyCode has a lot to tell about what it is doing. Probably too much actually. Fortunately, this could be modified by modifying LaunchFreeMyCode.py, or directly using the FreeMyCode command line prompt. The last thing you can do is to modify this behaviour directly in FreeMyCode.cpp and recompile it thereafter, however it requires you to dive into FreeMyCode source code (a little).
+
+#### A word about logging
+I hope (really!) that logs are self-explanatory, however it might be a bit overwhelming to dive into all FreeMyCode logs and stuff.
+You will find some information about how the process goes, and FreeMyCode will tell you if something is wrong, or missing. Some of those logs tells you which file it is currently inspecting, what kind of extensions were detected in the process, which ones are supported, what kind of licenses it is currently inspecting, etc. 
+As FreeMyCode only uses one execution thread at the moment, all operations are executed sequentially. Then it is rather easy to understand how FreeMyCode works. 
+
+Last but not least, one interesting feature of FreeMyCode is to detect previously licensed files. This is actually one of the key feature of this tool, without which it will be unsafe to run FreeMyCode on your projects.
+Such information could be found as well in FreeMyCode logs; thanks to it, you might easily find the name of the license and how close it is to what is actually written down in the files.
